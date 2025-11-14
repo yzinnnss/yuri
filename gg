@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Isaac</title>
+    <style>
+        body {
+            background: #111;
+            color: #0f0;
+            font-family: Arial, sans-serif;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            flex-direction: column;
+            height: 100vh;
+            margin: 0;
+        }
+
+        h1, p {
+            margin: 5px;
+        }
+
+        .isaac-grid {
+            display: grid;
+            grid-template-columns: repeat(5, 1fr);
+            gap: 10px;
+            margin-top: 20px;
+        }
+
+        .isaac-box {
+            padding: 20px;
+            background: #222;
+            border: 1px solid #0f0;
+            text-align: center;
+            font-size: 20px;
+        }
+    </style>
+</head>
+<body>
+    <h1>isaac</h1>
+    <p>isaac isaac isaac</p>
+
+    <div class="isaac-grid">
+        <div class="isaac-box">isaac</div>
+        <div class="isaac-box">isaac</div>
+        <div class="isaac-box">isaac</div>
+        <div class="isaac-box">isaac</div>
+        <div class="isaac-box">isaac</div>
+        <div class="isaac-box">isaac</div>
+        <div class="isaac-box">isaac</div>
+        <div class="isaac-box">isaac</div>
+        <div class="isaac-box">isaac</div>
+        <div class="isaac-box">isaac</div>
+    </div>
+
+    <script>
+        // Se quiser preencher automaticamente a página inteira com "isaac":
+        document.body.innerHTML += "<p>isaac ".repeat(100) + "</p>";
+    </script>
+</body>
+</html>
